@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="900" height="140" role="img" aria-label="Development insights">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8c7448"/><stop offset=".5" stop-color="#f1ddb0"/><stop offset="1" stop-color="#8c7448"/></linearGradient></defs>
+<style>.l{stroke-dasharray:900;animation:d 1.8s ease-out}@keyframes d{from{stroke-dashoffset:900}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<rect width="900" height="140" rx="6" fill="#0d1117"/>
+<text x="450" y="74" text-anchor="middle" font-family="Didot,'Bodoni MT',Georgia,serif" font-style="italic" font-size="40" fill="url(#g)">Development Insights</text>
+<path class="l" d="M0 101H900" fill="none" stroke="#8c7448"/>
+<text x="450" y="124" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#a8a29a">The work, measured over time</text>
+</svg>
