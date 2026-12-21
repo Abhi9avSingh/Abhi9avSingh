@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Abhinav Singh">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8c7448"/><stop offset=".5" stop-color="#f1ddb0"/><stop offset="1" stop-color="#8c7448"/></linearGradient></defs>
+<rect width="900" height="220" rx="6" fill="#0d1117"/>
+<rect x="12" y="12" width="876" height="196" rx="3" fill="none" stroke="#8c7448" stroke-opacity=".5"/>
+<text x="450" y="112" text-anchor="middle" font-family="Didot,'Bodoni MT',Georgia,serif" font-size="56" fill="url(#g)">Abhinav Singh</text>
+<text x="450" y="156" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="18" fill="#a8a29a">Aspiring software developer and student</text>
+</svg>
