@@ -1,0 +1,41 @@
+name: Gold profile cards
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: github_dark
+          UTC_OFFSET: 5.5
+          AUTO_PUSH: false
+      - name: Recolour to gold
+        run: |
+          sed -i \
+            -e 's/#0366d6/#f1ddb0/Ig' \
+            -e 's/#40c463/#c9a96a/Ig' \
+            -e 's/#77909c/#a8a29a/Ig' \
+            -e 's/#f34b7d/#f1ddb0/Ig' \
+            -e 's/#3178c6/#c9a96a/Ig' \
+            -e 's/#f1e05a/#a8894f/Ig' \
+            -e 's/#663399/#8c7448/Ig' \
+            -e 's/#3572a5/#6e6a63/Ig' \
+            -e 's/#e34c26/#d8c7a0/Ig' \
+            profile-summary-card-output/github_dark/*.svg
+      - name: Save cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output
+          git diff --cached --quiet || git commit -m "Update profile cards"
+          git push
